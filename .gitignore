@@ -1,0 +1,10 @@
+.generated_files/
+.ca/
+build/
+dist/
+nbproject/Makefile-*
+nbproject/Package-*
+nbproject/private/
+queuelogs/
+
+*.img
